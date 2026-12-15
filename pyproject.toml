@@ -1,0 +1,10 @@
+[project]
+name = "dirtree-prune"
+version = "0.1.0"
+description = "Pruned directory tree printer with depth, size, and ignore limits."
+authors = [{ name = "L. Meijer" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+dirtree = "dirtree:main"
